@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Global typography defaults */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-base leading-normal;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold text-base;
+  }
+
+  h1 {
+    @apply text-4xl sm:text-5xl leading-tight mb-4;
+  }
+
+  h2 {
+    @apply text-3xl sm:text-4xl leading-tight mb-3 mt-8;
+  }
+
+  h3 {
+    @apply text-2xl sm:text-3xl leading-snug mb-2;
+  }
+
+  h4 {
+    @apply text-xl sm:text-2xl mb-2;
+  }
+
+  p {
+    @apply mb-4 leading-relaxed;
+  }
+
+  a {
+    @apply text-primary hover:text-primary-dark transition-colors;
+  }
+
+  /* Article body typography */
+  article {
+    p {
+      @apply leading-relaxed mb-6;
+    }
+
+    img {
+      @apply max-w-full h-auto rounded-lg my-8;
+    }
+
+    blockquote {
+      @apply border-l-4 border-primary pl-4 italic text-neutral-700 my-6;
+    }
+
+    ul, ol {
+      @apply ml-6 mb-6;
+    }
+
+    li {
+      @apply mb-2;
+    }
+  }
+
+  /* Utilities */
+  .prose {
+    @apply max-w-prose;
+  }
+
+  .sr-only {
+    @apply absolute w-px h-px p-0 -m-px overflow-hidden clip-path-inset;
+  }
+}
+
+@layer components {
+  /* Common button styles */
+  .btn {
+    @apply inline-block px-4 py-2 rounded font-medium transition-colors;
+  }
+
+  .btn-primary {
+    @apply inline-block px-4 py-2 rounded font-medium transition-colors bg-primary text-white hover:bg-primary-dark;
+  }
+
+  .btn-secondary {
+    @apply inline-block px-4 py-2 rounded font-medium transition-colors bg-neutral-100 text-base hover:bg-neutral-200;
+  }
+
+  /* Input styles */
+  input, textarea, select {
+    @apply bg-white border border-neutral-200 rounded px-3 py-2 font-sans text-base focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+}
